@@ -1,0 +1,33 @@
+BINARY EVALUATION LICENSE
+
+Copyright (c) 2026 <Your Name>
+
+1. Grant of License
+   The Licensor grants you a limited, non-exclusive, non-transferable license to use the provided binary software solely for evaluation and testing purposes.
+
+2. Permitted Use
+   You may:
+
+* install and run the software
+* evaluate its functionality
+* use it for personal or internal testing purposes
+
+3. Restrictions
+   You may NOT:
+
+* use the software in any commercial product or service
+* distribute the software as part of a commercial product
+* sell, sublicense, rent, lease, or otherwise commercialize the software
+* reverse engineer, decompile, or modify the binary
+
+4. Redistribution
+   Redistribution of the binary is not permitted without written permission from the Licensor.
+
+5. No Warranty
+   The software is provided "AS IS", without warranty of any kind.
+
+6. Termination
+   This license terminates automatically if you violate any of the terms.
+
+7. Governing Law
+   This license shall be governed by the laws of <Country>.
