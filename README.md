@@ -67,9 +67,9 @@ Bitte lesen Sie dazu die Datei License.txt
 
 ### macOS
 <p align="center">
-  <img src="https://github.com/rwelz/DocQuery-Binaries/Dropping a PDF.jpg?raw=true" width="300">
-  <img src="https://github.com/rwelz/DocQuery-Binaries/PDF dropped and analyzed.jpg?raw=true" width="300">
-  <img src="https://github.com/rwelz/DocQuery-Binaries/question asked.jpg?raw=true" width="300">
+  <img src="https://github.com/rwelz/DocQuery-Binaries/Dropping%20a%20PDF.jpg?raw=true" width="300">
+  <img src="https://github.com/rwelz/DocQuery-Binaries/PDF%20dropped%20and%20analyzed.jpg?raw=true" width="300">
+  <img src="https://github.com/rwelz/DocQuery-Binaries/question%20asked.jpg?raw=true" width="300">
 </p>
 
 
