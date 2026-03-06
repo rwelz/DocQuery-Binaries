@@ -1,7 +1,7 @@
 # 📱 Ultimate Portfolio App
 
 <p align="center">
-    <img src="https://img.shields.io/badge/macOS Ventura.svg" />
+    <img src="https://img.shields.io/badge/macOS-26-brightgreen.svg" />
     <img src="https://img.shields.io/badge/Swift-5.0-brightgreen.svg" />
     <a href="https://troet.cafe/@RobertWelz" rel="me">
         <img src="https://img.shields.io/badge/Contact-@RobertWelz-lightgrey.svg?style=flat" alt="Mastodon: @RobertWelz in troet.cafe" />
@@ -50,7 +50,7 @@ mit dem Dokument sprechen lassen, um genau zu erfahren, was er wissen muss.
 
 ## 🛠️ Systemvoraussetzungen
 
-- macOS Ventura oder neuer
+- macOS 26 oder neuer
 
 ---
 
