@@ -20,7 +20,7 @@ Da der SouceCode dieses Projekts nicht frei erhältlich ist, habe ich diesen hie
 Ihre Daten verlassen dabei nicht Ihren Mac sondern bleiben lokal auf Ihrem Mac.
 
 🔗 **Live Repository:**  
-https://github.com/rwelz/DocQuery Binaries
+https://github.com/rwelz/DocQuery-Binaries
 
 ---
 
